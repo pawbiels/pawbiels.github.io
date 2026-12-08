@@ -1,21 +1,15 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc 3.12.1" />
+  <meta name="generator" content="pandoc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>Zadania</title>
   <style>
-    /* Default styles provided by pandoc.
-    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-    */
+    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: 1.5em;}
-    div.column{flex: auto;}
-    @media screen {
-    div.columns{gap: min(4vw, 1.5em);}
-    div.column{overflow-x: auto;}
-    }
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     /* The extra [class] is a hack that increases specificity enough to
        override a similar rule in reveal.js */
@@ -26,6 +20,7 @@
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
   </style>
   <link rel="stylesheet" href="/css/pico.css" />
   <link rel="stylesheet" href="/css/custom.css" />
@@ -37,7 +32,8 @@
 <h1 id="zadania-wm">Zadania WM</h1>
 <p><a href="../"><strong>Wstecz</strong></a></p>
 <p><em>pawbiels ver 07.10.2026</em></p>
-<h2 id="ramy-statycznie-wyznaczalne">Ramy statycznie wyznaczalne</h2>
+<h2 id="zakres-kolokwium-nr-1">Zakres kolokwium nr 1</h2>
+<h3 id="ramy-statycznie-wyznaczalne">Ramy statycznie wyznaczalne</h3>
 <p>Wyznacz wykresy sił wewnętrznych N, T, M w poniższych ramach
 obciążonych siłami skupionymi. Sprawdź równowagę sił wewnętrznych w
 narożnikach lub węzłach.</p>
@@ -45,6 +41,44 @@ narożnikach lub węzłach.</p>
 
 <img class="svg" src="./rama02.svg" alt="Rama 2">
 
+<h2 id="zakres-kolokwium-nr-2">Zakres kolokwium nr 2</h2>
+<h3 id="ściskanie-i-rozciąganie">Ściskanie i rozciąganie</h3>
+<h3 id="zginanie">Zginanie</h3>
+<h4 id="geometryczne-momenty-bezwładności">Geometryczne momenty
+bezwładności</h4>
+<p>Wyznacz charakterystyki geometryczne poniższych przekrojów:</p>
+<ul>
+<li>pole powierzchni przekroju poprzecznego,</li>
+<li>położenie środka ciężkości,</li>
+<li>geometryczne momenty bezwładności względem głównych osi bezwładności
+<em>y</em> i <em>z</em>.</li>
+</ul>
+<img class="svg" src="./przekroj01.svg" alt="Przekrój 1">
+
+<img class="svg" src="./przekroj02.svg" alt="Przekrój 2">
+
+<img class="svg" src="./przekroj03.svg" alt="Przekrój 3">
+
+<img class="svg" src="./przekroj04.svg" alt="Przekrój 4">
+
+<h4 id="zginanie-proste">Zginanie proste</h4>
+<h4 id="zginanie-ukośne">Zginanie ukośne</h4>
+<h4 id="zginanie-z-siłą-normalną">Zginanie z siłą normalną</h4>
+<h2 id="zakres-kolokwium-nr-3">Zakres kolokwium nr 3</h2>
+<h3 id="skręcanie">Skręcanie</h3>
+<p>Dla prętów o przekrojach kołowych lub rur okrągłych:</p>
+<p><span class="math display">$$ \tau(\rho)= \frac{M_x}{I_x} \rho
+$$</span></p>
+<p>Dla prętów o przekrojach cienkościennych otwartych:</p>
+<p><span class="math display">$$ \tau(t) = \frac{M_x}{I_\text{S}} t
+$$</span></p>
+<p><span class="math display">$$ I_\text{S} = \frac{\sum ht^3}{3}
+$$</span></p>
+<p>Dla prętów o przekrojach cienkościennych zamkniętych:</p>
+<p><span class="math display">$$ \tau(t) = \frac{M_x}{2 A t}
+$$</span></p>
+<p><span class="math display">$$ I_\text{S} = \frac{4 A^2}{\sum h/t }
+$$</span></p>
 </main>
 </body>
 </html>

@@ -25,6 +25,31 @@ Wyznacz wykresy sił wewnętrznych N, T, M w poniższych ramach obciążonych si
 
 ## Zakres kolokwium nr 2
 
+### Ściskanie i rozciąganie
+
+### Zginanie
+
+#### Geometryczne momenty bezwładności
+
+Wyznacz charakterystyki geometryczne poniższych przekrojów:
+- pole powierzchni przekroju poprzecznego,
+- położenie środka ciężkości,
+- geometryczne momenty bezwładności względem głównych osi bezwładności _y_ i _z_.
+
+<img class="svg" src="./przekroj01.svg" alt="Przekrój 1">
+
+<img class="svg" src="./przekroj02.svg" alt="Przekrój 2">
+
+<img class="svg" src="./przekroj03.svg" alt="Przekrój 3">
+
+<img class="svg" src="./przekroj04.svg" alt="Przekrój 4">
+
+#### Zginanie proste
+
+#### Zginanie ukośne
+
+#### Zginanie z siłą normalną
+
 ## Zakres kolokwium nr 3
 
 ### Skręcanie
@@ -35,7 +60,7 @@ $$ \tau(\rho)= \frac{M_x}{I_x} \rho $$
 
 Dla prętów o przekrojach cienkościennych otwartych:
 
-$$ \tau(t) = \frac{M_x}{t I_\text{S}} $$
+$$ \tau(t) = \frac{M_x}{I_\text{S}} t $$
 
 $$ I_\text{S} = \frac{\sum ht^3}{3} $$
 
