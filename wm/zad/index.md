@@ -7,11 +7,24 @@ header-includes:
 
 <main>
 
-# Zadania WM
+# Zadania WM <!-- omit in toc -->
 
 [**Wstecz**](../)
 
-_pawbiels ver 07.10.2026_
+_wersja 08.12.2026_
+
+- [Zakres kolokwium nr 1](#zakres-kolokwium-nr-1)
+  - [Ramy statycznie wyznaczalne](#ramy-statycznie-wyznaczalne)
+- [Zakres kolokwium nr 2](#zakres-kolokwium-nr-2)
+  - [Ściskanie i rozciąganie](#ściskanie-i-rozciąganie)
+  - [Zginanie](#zginanie)
+    - [Geometryczne momenty bezwładności](#geometryczne-momenty-bezwładności)
+    - [Zginanie proste](#zginanie-proste)
+    - [Zginanie ukośne](#zginanie-ukośne)
+    - [Zginanie z siłą normalną](#zginanie-z-siłą-normalną)
+- [Zakres kolokwium nr 3](#zakres-kolokwium-nr-3)
+  - [Skręcanie](#skręcanie)
+
 
 ## Zakres kolokwium nr 1
 
@@ -22,6 +35,8 @@ Wyznacz wykresy sił wewnętrznych N, T, M w poniższych ramach obciążonych si
 <img class="svg" src="./rama01.svg" alt="Rama 1">
 
 <img class="svg" src="./rama02.svg" alt="Rama 2">
+
+Uwaga: Przypomnieć o dodaniu przykładów przed kolokwium poprawkowym xD
 
 ## Zakres kolokwium nr 2
 
