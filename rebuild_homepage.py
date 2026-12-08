@@ -32,7 +32,7 @@ for folder in folders:
             "-f", "gfm",
             "-t", "html",
             "--standalone",
-            "--webtex",
+            "--mathjax",
             "--css=/css/pico.css",
             "--css=/css/custom.css",
             "-o", "index.html",
