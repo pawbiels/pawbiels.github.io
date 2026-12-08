@@ -18,6 +18,7 @@ _wersja 08.12.2026_
 - [Zakres kolokwium nr 2](#zakres-kolokwium-nr-2)
   - [Ściskanie i rozciąganie](#ściskanie-i-rozciąganie)
   - [Zginanie](#zginanie)
+    - [Wzory](#wzory)
     - [Geometryczne momenty bezwładności](#geometryczne-momenty-bezwładności)
     - [Zginanie proste](#zginanie-proste)
     - [Zginanie ukośne](#zginanie-ukośne)
@@ -43,6 +44,26 @@ Uwaga: Przypomnieć o dodaniu przykładów przed kolokwium poprawkowym xD
 ### Ściskanie i rozciąganie
 
 ### Zginanie
+
+#### Wzory
+
+Centralne momenty bezwładności prostokąta:
+
+$$ I_{y\text{C}} = \frac{bh^3}{12} $$
+$$ I_{z\text{C}} = \frac{hb^3}{12} $$
+
+Centralne momenty bezwładności koła:
+
+$$ I_{y\text{C}} = I_{z\text{C}} = \frac{\pi R^4}{4} $$
+
+Momenty bezwładności figury względem osi odsuniętych od środka ciężkości figury:
+
+$$ I_y = I_{y\text{C}} + Az_\text{C}^2 $$
+$$ I_z = I_{z\text{C}} + Ay_\text{C}^2 $$
+
+Rozkład naprężeń normalnych w przekroju przy zginaniu ukośnym z siłą normalną:
+
+$$ \sigma(y,z) = \frac{N_x}{A} + \frac{M_y}{I_y}z - \frac{M_z}{I_z}y $$
 
 **Uwaga!** W poniższych przykładach ze zginaniem musisz właściwie zinterpretować znak momentu zginającego na podstawie zwrotu wektora w płaszczyźnie przekroju na rysunku.
 
