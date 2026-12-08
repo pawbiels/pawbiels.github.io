@@ -29,6 +29,8 @@ Wyznacz wykresy sił wewnętrznych N, T, M w poniższych ramach obciążonych si
 
 ### Zginanie
 
+**Uwaga!** W poniższych przykładach ze zginaniem musisz właściwie zinterpretować znak momentu zginającego na podstawie zwrotu wektora w płaszczyźnie przekroju na rysunku.
+
 #### Geometryczne momenty bezwładności
 
 Wyznacz charakterystyki geometryczne poniższych przekrojów:
@@ -46,9 +48,21 @@ Wyznacz charakterystyki geometryczne poniższych przekrojów:
 
 #### Zginanie proste
 
+Wyznacz rozkład naprężeń normalnych w przekrojach obciążonych momentem zginającym względem jednej z osi głównych.
+
+<img class="svg" src="./zginanieProste01.svg" alt="">
+
 #### Zginanie ukośne
 
+Wyznacz rozkład naprężeń normalnych w przekrojach obciążonych momentem zginającym względem obydwu osi głównych.
+
+<img class="svg" src="./zginanieUkosne01.svg" alt="">
+
 #### Zginanie z siłą normalną
+
+Wyznacz rozkład naprężeń normalnych w przekrojach obciążonych momentem lub momentami zginającymi oraz siłą normalną.
+
+<img class="svg" src="./zginanieWszystko01.svg" alt="">
 
 ## Zakres kolokwium nr 3
 
